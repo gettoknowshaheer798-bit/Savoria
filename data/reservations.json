@@ -1,0 +1,20 @@
+[
+  {
+    "id": "SVR-1000",
+    "name": "Shaheer",
+    "email": "ahmedshaheer324@gmail.com",
+    "date": "2026-07-17",
+    "time": "12:00",
+    "partySize": 2,
+    "createdAt": "2026-06-30T21:40:28.714Z"
+  },
+  {
+    "id": "SVR-1001",
+    "name": "Muhammad Shaheer",
+    "email": "ahmedshaheer324@gmail.com",
+    "date": "2026-08-01",
+    "time": "04:42",
+    "partySize": 2,
+    "createdAt": "2026-06-30T21:42:49.522Z"
+  }
+]
